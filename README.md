@@ -14,12 +14,25 @@ Currently, I estimate the engine’s strength to be between **2250-2300 Elo** (a
 
 **Download & Run**
 
-- **Option 1:** Download the `.exe` file from the latest release and run it directly.
+- **Option 1:** Download the `.exe` file from the [latest release](https://github.com/hmeshy/ByteChess/releases/latest) and run it directly. (Note that currently only a Windows executable is attached)
 - **Option 2:** Clone the repository and run:
 
 ```bash
 cargo run --release
 ```
+## Playing Strength Over Time
+
+| Version | Approximate Elo |
+|---|---:|
+| v1.1 | 1620 |
+| v1.2 | 1765 |
+| v2.0 | 2065 |
+| v2.1 | 2250 |
+
+Version 2.1 achieved a measured improvement of **186.8 ± 34.2 Elo** over v2.0 across 338 games. Absolute playing strength is estimated through matches against established rated chess engines, while relative improvements are measured through head-to-head testing between versions.
+
+Detailed benchmark results and game records can be found on the [Releases](https://github.com/hmeshy/ByteChess/releases) page.
+
 ## Features
 
 ### **Move Generation**
