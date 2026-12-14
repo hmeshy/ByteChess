@@ -6,7 +6,7 @@ It’s my personal project to both:
 1. Learn how to code in Rust.  
 2. Explore how strong a chess engine can be **without** structural evaluation features like piece-square tables, instead focusing on dynamic positional factors like mobility and activity.
 
-Currently, I estimate the engine’s strength to be between **2000-2100 Elo** (as of version 2.0).
+Currently, I estimate the engine’s strength to be between **2250-2300 Elo** (as of version 2.1).
 
 ---
 
