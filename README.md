@@ -31,6 +31,8 @@ cargo run --release
 - Negamax with Alpha-Beta Pruning
 - Zobrist Hash Tables
 - Quiescence Search
+- Principal Variation Search
+- History Heuristic
 - Null Move Pruning
 - Late Move Reduction (LMR)
 - Aspiration Windows
@@ -43,7 +45,7 @@ cargo run --release
 - Mobility
 - Basic Pawn Structure
 - Basic King Safety
-- (As of v2.0) Tuned Parameters via Texel's Tuning Method
+- Tuned Parameters via Texel's Tuning Method
 
 ---
 
